@@ -28,34 +28,6 @@ body {
   padding: 0.2rem 1rem;
 }
 
-#btn {
-  margin: 1em;
-  padding: 0.6em 1em;
-  background-color: lightskyblue;
-  cursor: pointer;
-  border: none;
-  outline: none;
-  border-radius: 0.2rem;
-  margin-bottom: 1.4em;
-  box-shadow: 0 4px rgba(111, 172, 193, 1);
-  position: relative;
-  top: 0;
-}
-
-#btn:hover {
-  top: 0;
-  transform: unset;
-  filter: brightness(0.96);
-}
-
-#btn:active {
-  top: 2px;
-  border: none;
-  box-shadow: 0 2px rgba(111, 172, 193, 1);
-  transform: translateY(2px);
-  filter: brightness(0.96);
-}
-
 .input-container {
   display: flex;
   justify-content: flex-start;
