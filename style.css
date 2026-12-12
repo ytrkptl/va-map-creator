@@ -28,22 +28,6 @@ body {
   padding: 0.2rem 1rem;
 }
 
-.input-container {
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
-  flex-direction: row;
-  flex-wrap: wrap;
-  gap: 1em;
-}
-
-.input-container > div {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-}
-
 /* to make tweakpane move to left */
 .tp-dfwv {
   left: 0;
